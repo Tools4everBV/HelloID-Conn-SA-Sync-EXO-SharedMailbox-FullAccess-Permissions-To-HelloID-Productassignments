@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com), and this project adheres to [Semantic Versioning](https://semver.org).
 
-## [1.3.0] - 08-12-2026
+## [1.3.0] - 2026-12-08
 
 ### Added
 - Test run (`$testRun`, `$testRunProducts`, `$testRunMaxProducts`) to limit the run to a few products and log every planned change.
